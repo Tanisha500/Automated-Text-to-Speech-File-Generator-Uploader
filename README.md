@@ -36,3 +36,6 @@ Built an automation workflow in n8n that converts text into speech using the Ele
 - Binary File Handling – For audio file creation and processing.
 
 - Automation Concepts – Triggers, workflow orchestration, and integration pipelines.
+
+## Workflow Screenshot
+<img width="1121" height="308" alt="image" src="https://github.com/user-attachments/assets/d501f6e0-62c7-4a86-a88f-e0c3283efc29" />
