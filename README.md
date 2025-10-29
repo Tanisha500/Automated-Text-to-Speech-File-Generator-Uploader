@@ -33,6 +33,6 @@ Built an automation workflow in n8n that converts text into speech using the Ele
 
 - Ideal for content creators, podcasters, or news automation systems.
 
-Binary File Handling – For audio file creation and processing.
+- Binary File Handling – For audio file creation and processing.
 
-Automation Concepts – Triggers, workflow orchestration, and integration pipelines.
+- Automation Concepts – Triggers, workflow orchestration, and integration pipelines.
